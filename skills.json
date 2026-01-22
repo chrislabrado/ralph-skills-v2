@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Ralph Skills Registry - Autonomous project execution skills for Claude Code",
+  "version": "1.0.0",
+  "enabled": [
+    "vega/ralph-project",
+    "vega/ralph-refactor",
+    "vega/ralph-swarm",
+    "vega/ralph-wiggum",
+    "vega/ralph-context"
+  ],
+  "disabled": [],
+  "aliases": {
+    "ralph-project": "vega/ralph-project",
+    "run-project": "vega/ralph-project",
+    "execute-project": "vega/ralph-project",
+    "project-run": "vega/ralph-project",
+    "ralph-swarm": "vega/ralph-swarm",
+    "swarm": "vega/ralph-swarm",
+    "parallel": "vega/ralph-swarm",
+    "multi-phase": "vega/ralph-swarm",
+    "batch-execute": "vega/ralph-swarm",
+    "ralph-wiggum": "vega/ralph-wiggum",
+    "ralph-persona": "vega/ralph-wiggum",
+    "wiggum": "vega/ralph-wiggum",
+    "hey-ralph": "vega/ralph-wiggum",
+    "ralph-refactor": "vega/ralph-refactor",
+    "refactor": "vega/ralph-refactor",
+    "architect-review": "vega/ralph-refactor",
+    "project-review": "vega/ralph-refactor",
+    "qa-project": "vega/ralph-refactor",
+    "ralph-context": "vega/ralph-context",
+    "architect": "vega/ralph-context",
+    "enterprise": "vega/ralph-context",
+    "distinguished": "vega/ralph-context"
+  },
+  "sources": {
+    "vega": {
+      "repository": "local",
+      "description": "Ralph skills - autonomous project execution and workflow automation"
+    }
+  }
+}
